@@ -1,0 +1,21 @@
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.Set;
+import java.util.Arrays;
+
+public class ArrayListUtils {
+
+    public static ArrayList<String> findUniqueElements(ArrayList<String> inputList) {
+        Set<String> uniqueSet = new HashSet<>(inputList);
+        ArrayList<String> uniqueList = new ArrayList<>(uniqueSet);
+        return uniqueList;
+    }
+
+    public static void main(String[] args) {
+        ArrayList<String> listWithDuplicates = new ArrayList<>(Arrays.asList("apple", "banana", "apple", "orange", "banana", "grape"));
+        System.out.println("Original list: " + listWithDuplicates);
+
+        ArrayList<String> listWithoutDuplicates = findUniqueElements(listWithDuplicates);
+        System.out.println("Unique elements: " + listWithoutDuplicates);
+    }
+}
